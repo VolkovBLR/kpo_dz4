@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "y6o+JhrhQDQ=",
+  "success": true,
+  "projectFilePath": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Gateway/VyshMarket.Gateway.csproj",
+  "expectedPackageFiles": [
+    "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/23ed84c0a034716c43ed8eeb692d1fee/nuget/system.io.hashing/8.0.0/system.io.hashing.8.0.0.nupkg.sha512",
+    "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/23ed84c0a034716c43ed8eeb692d1fee/nuget/yarp.reverseproxy/2.3.0/yarp.reverseproxy.2.3.0.nupkg.sha512"
+  ],
+  "logs": []
+}
