@@ -103,7 +103,7 @@
     ]
   },
   "packageFolders": {
-    "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/23ed84c0a034716c43ed8eeb692d1fee/nuget": {}
+    "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/09335ce7670d6a8fc963550028e7634d/nuget": {}
   },
   "project": {
     "version": "1.0.0",
@@ -111,7 +111,7 @@
       "projectUniqueName": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Gateway/VyshMarket.Gateway.csproj",
       "projectName": "VyshMarket.Gateway",
       "projectPath": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Gateway/VyshMarket.Gateway.csproj",
-      "packagesPath": "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/23ed84c0a034716c43ed8eeb692d1fee/nuget",
+      "packagesPath": "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/09335ce7670d6a8fc963550028e7634d/nuget",
       "outputPath": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Gateway/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [

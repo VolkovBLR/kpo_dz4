@@ -10,7 +10,7 @@
         "projectUniqueName": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Contracts/VyshMarket.Contracts.csproj",
         "projectName": "VyshMarket.Contracts",
         "projectPath": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Contracts/VyshMarket.Contracts.csproj",
-        "packagesPath": "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/23ed84c0a034716c43ed8eeb692d1fee/nuget",
+        "packagesPath": "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/09335ce7670d6a8fc963550028e7634d/nuget",
         "outputPath": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Contracts/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
@@ -381,7 +381,7 @@
         "projectUniqueName": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Messaging/VyshMarket.Messaging.csproj",
         "projectName": "VyshMarket.Messaging",
         "projectPath": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Messaging/VyshMarket.Messaging.csproj",
-        "packagesPath": "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/23ed84c0a034716c43ed8eeb692d1fee/nuget",
+        "packagesPath": "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/09335ce7670d6a8fc963550028e7634d/nuget",
         "outputPath": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Messaging/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
@@ -770,7 +770,7 @@
         "projectUniqueName": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Orders/VyshMarket.Orders.csproj",
         "projectName": "VyshMarket.Orders",
         "projectPath": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Orders/VyshMarket.Orders.csproj",
-        "packagesPath": "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/23ed84c0a034716c43ed8eeb692d1fee/nuget",
+        "packagesPath": "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/09335ce7670d6a8fc963550028e7634d/nuget",
         "outputPath": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Orders/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
@@ -1293,7 +1293,7 @@
         "projectUniqueName": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Payments/VyshMarket.Payments.csproj",
         "projectName": "VyshMarket.Payments",
         "projectPath": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Payments/VyshMarket.Payments.csproj",
-        "packagesPath": "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/23ed84c0a034716c43ed8eeb692d1fee/nuget",
+        "packagesPath": "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/09335ce7670d6a8fc963550028e7634d/nuget",
         "outputPath": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Payments/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
@@ -1816,7 +1816,7 @@
         "projectUniqueName": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/tests/VyshMarket.Tests/VyshMarket.Tests.csproj",
         "projectName": "VyshMarket.Tests",
         "projectPath": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/tests/VyshMarket.Tests/VyshMarket.Tests.csproj",
-        "packagesPath": "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/23ed84c0a034716c43ed8eeb692d1fee/nuget",
+        "packagesPath": "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/09335ce7670d6a8fc963550028e7634d/nuget",
         "outputPath": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/tests/VyshMarket.Tests/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
@@ -1833,6 +1833,9 @@
             "framework": "net11.0",
             "targetAlias": "net11.0",
             "projectReferences": {
+              "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Contracts/VyshMarket.Contracts.csproj": {
+                "projectPath": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Contracts/VyshMarket.Contracts.csproj"
+              },
               "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Orders/VyshMarket.Orders.csproj": {
                 "projectPath": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Orders/VyshMarket.Orders.csproj"
               },

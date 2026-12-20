@@ -1,0 +1,93 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: vysh
+      POSTGRES_PASSWORD: vysh
+      POSTGRES_DB: postgres
+    volumes:
+      - ./deploy/init-db.sql:/docker-entrypoint-initdb.d/init.sql:ro
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U vysh -d postgres"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    environment:
+      RABBITMQ_DEFAULT_USER: vysh
+      RABBITMQ_DEFAULT_PASS: vysh
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  orders:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile
+      args:
+        PROJECT: src/VyshMarket.Orders/VyshMarket.Orders.csproj
+        DLL: VyshMarket.Orders.dll
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ConnectionStrings__Database: Host=postgres;Port=5432;Database=vysh_orders;Username=vysh;Password=vysh
+      RabbitMq__Host: rabbitmq
+      RabbitMq__User: vysh
+      RabbitMq__Password: vysh
+      RabbitMq__Exchange: vyshmarket
+    ports:
+      - "8081:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+
+  payments:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile
+      args:
+        PROJECT: src/VyshMarket.Payments/VyshMarket.Payments.csproj
+        DLL: VyshMarket.Payments.dll
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ConnectionStrings__Database: Host=postgres;Port=5432;Database=vysh_payments;Username=vysh;Password=vysh
+      RabbitMq__Host: rabbitmq
+      RabbitMq__User: vysh
+      RabbitMq__Password: vysh
+      RabbitMq__Exchange: vyshmarket
+    ports:
+      - "8082:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+
+  gateway:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile
+      args:
+        PROJECT: src/VyshMarket.Gateway/VyshMarket.Gateway.csproj
+        DLL: VyshMarket.Gateway.dll
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ReverseProxy__Clusters__orders__Destinations__d1__Address: http://orders:8080
+      ReverseProxy__Clusters__payments__Destinations__d1__Address: http://payments:8080
+    ports:
+      - "8080:8080"
+    depends_on:
+      - orders
+      - payments
+
+volumes:
+  pgdata:

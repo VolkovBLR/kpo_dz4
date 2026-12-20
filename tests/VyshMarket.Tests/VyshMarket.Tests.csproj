@@ -20,6 +20,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\..\src\VyshMarket.Contracts\VyshMarket.Contracts.csproj" />
     <ProjectReference Include="..\..\src\VyshMarket.Orders\VyshMarket.Orders.csproj" />
     <ProjectReference Include="..\..\src\VyshMarket.Payments\VyshMarket.Payments.csproj" />
   </ItemGroup>

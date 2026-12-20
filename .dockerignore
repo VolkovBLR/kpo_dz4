@@ -1,0 +1,6 @@
+**/.git
+**/.vs
+**/.DS_Store
+**/bin
+**/obj
+**/*.user

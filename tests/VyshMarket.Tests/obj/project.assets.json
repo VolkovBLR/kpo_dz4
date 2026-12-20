@@ -2220,6 +2220,7 @@
     "net11.0": [
       "Microsoft.EntityFrameworkCore.Sqlite >= 11.0.1",
       "Microsoft.NET.Test.Sdk >= 17.14.1",
+      "VyshMarket.Contracts >= 1.0.0",
       "VyshMarket.Orders >= 1.0.0",
       "VyshMarket.Payments >= 1.0.0",
       "coverlet.collector >= 6.0.4",
@@ -2228,7 +2229,7 @@
     ]
   },
   "packageFolders": {
-    "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/23ed84c0a034716c43ed8eeb692d1fee/nuget": {}
+    "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/09335ce7670d6a8fc963550028e7634d/nuget": {}
   },
   "project": {
     "version": "1.0.0",
@@ -2236,7 +2237,7 @@
       "projectUniqueName": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/tests/VyshMarket.Tests/VyshMarket.Tests.csproj",
       "projectName": "VyshMarket.Tests",
       "projectPath": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/tests/VyshMarket.Tests/VyshMarket.Tests.csproj",
-      "packagesPath": "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/23ed84c0a034716c43ed8eeb692d1fee/nuget",
+      "packagesPath": "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/09335ce7670d6a8fc963550028e7634d/nuget",
       "outputPath": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/tests/VyshMarket.Tests/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
@@ -2253,6 +2254,9 @@
           "framework": "net11.0",
           "targetAlias": "net11.0",
           "projectReferences": {
+            "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Contracts/VyshMarket.Contracts.csproj": {
+              "projectPath": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Contracts/VyshMarket.Contracts.csproj"
+            },
             "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Orders/VyshMarket.Orders.csproj": {
               "projectPath": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Orders/VyshMarket.Orders.csproj"
             },

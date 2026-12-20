@@ -90,22 +90,6 @@
           "buildTransitive/net10.0/_._": {}
         }
       },
-      "Microsoft.Extensions.Hosting.Abstractions/11.0.1": {
-        "type": "package",
-        "compile": {
-          "lib/net11.0/_._": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net11.0/_._": {
-            "related": ".xml"
-          }
-        },
-        "build": {
-          "buildTransitive/net10.0/_._": {}
-        }
-      },
       "Microsoft.Extensions.Logging/11.0.1": {
         "type": "package",
         "dependencies": {
@@ -298,35 +282,6 @@
         "useSharedDesignerContext.txt"
       ]
     },
-    "Microsoft.Extensions.Hosting.Abstractions/11.0.1": {
-      "sha512": "VTtIzYt2ktNtdznfFQdEMMzGYZ9F0h+MPy5scfTjWKj3dIYb6EX5GNcbpK7XHoFl/SxQ+0RpLHo8T4h9Ar5org==",
-      "type": "package",
-      "path": "microsoft.extensions.hosting.abstractions/11.0.1",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "PACKAGE.md",
-        "THIRD-PARTY-NOTICES.TXT",
-        "buildTransitive/net10.0/_._",
-        "buildTransitive/net461/Microsoft.Extensions.Hosting.Abstractions.targets",
-        "buildTransitive/net462/_._",
-        "buildTransitive/netcoreapp2.0/Microsoft.Extensions.Hosting.Abstractions.targets",
-        "lib/net10.0/Microsoft.Extensions.Hosting.Abstractions.dll",
-        "lib/net10.0/Microsoft.Extensions.Hosting.Abstractions.xml",
-        "lib/net11.0/Microsoft.Extensions.Hosting.Abstractions.dll",
-        "lib/net11.0/Microsoft.Extensions.Hosting.Abstractions.xml",
-        "lib/net462/Microsoft.Extensions.Hosting.Abstractions.dll",
-        "lib/net462/Microsoft.Extensions.Hosting.Abstractions.xml",
-        "lib/netstandard2.0/Microsoft.Extensions.Hosting.Abstractions.dll",
-        "lib/netstandard2.0/Microsoft.Extensions.Hosting.Abstractions.xml",
-        "lib/netstandard2.1/Microsoft.Extensions.Hosting.Abstractions.dll",
-        "lib/netstandard2.1/Microsoft.Extensions.Hosting.Abstractions.xml",
-        "microsoft.extensions.hosting.abstractions.11.0.1.nupkg.sha512",
-        "microsoft.extensions.hosting.abstractions.nuspec",
-        "useSharedDesignerContext.txt"
-      ]
-    },
     "Microsoft.Extensions.Logging/11.0.1": {
       "sha512": "nhyQtnOfPUumnAzPRRHLUFh9IbKMdjpFnJNVxwTA3k8Z8jgMMb7eUGPNyQgwDwMop+UQUPyuo1D7au4hZYqrPQ==",
       "type": "package",
@@ -412,14 +367,13 @@
   "projectFileDependencyGroups": {
     "net11.0": [
       "Microsoft.EntityFrameworkCore >= 11.0.1",
-      "Microsoft.Extensions.Hosting.Abstractions >= 11.0.1",
       "Npgsql.EntityFrameworkCore.PostgreSQL >= 11.0.0",
       "RabbitMQ.Client >= 6.8.1",
       "VyshMarket.Contracts >= 1.0.0"
     ]
   },
   "packageFolders": {
-    "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/23ed84c0a034716c43ed8eeb692d1fee/nuget": {}
+    "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/09335ce7670d6a8fc963550028e7634d/nuget": {}
   },
   "project": {
     "version": "1.0.0",
@@ -427,7 +381,7 @@
       "projectUniqueName": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Messaging/VyshMarket.Messaging.csproj",
       "projectName": "VyshMarket.Messaging",
       "projectPath": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Messaging/VyshMarket.Messaging.csproj",
-      "packagesPath": "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/23ed84c0a034716c43ed8eeb692d1fee/nuget",
+      "packagesPath": "/var/folders/d9/qt0zdj71503dzx00_lhvnw0m0000gn/T/cursor-sandbox-cache/09335ce7670d6a8fc963550028e7634d/nuget",
       "outputPath": "/Users/takeanap/se/prj/AisdHW1/se-dsalgo-26-st-neoboyyy/vyshmarket/src/VyshMarket.Messaging/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
@@ -468,10 +422,6 @@
         "targetAlias": "net11.0",
         "dependencies": {
           "Microsoft.EntityFrameworkCore": {
-            "target": "Package",
-            "version": "[11.0.1, )"
-          },
-          "Microsoft.Extensions.Hosting.Abstractions": {
             "target": "Package",
             "version": "[11.0.1, )"
           },
@@ -813,17 +763,5 @@
         }
       }
     }
-  },
-  "logs": [
-    {
-      "code": "NU1510",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "PackageReference Microsoft.Extensions.Hosting.Abstractions не будет урезано. Этот пакет доступен автоматически, и на него не нужно явно ссылаться. Удалите элемент PackageReference.",
-      "libraryId": "Microsoft.Extensions.Hosting.Abstractions",
-      "targetGraphs": [
-        "net11.0"
-      ]
-    }
-  ]
+  }
 }
